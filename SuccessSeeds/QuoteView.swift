@@ -14,6 +14,9 @@ struct QuoteView: View {
             VStack(spacing: 20) {
                 Text(viewModel.selectedQuote.message)
                     .font(.title)
+                    .frame(height: 500)
+                    .multilineTextAlignment(.leading)
+                    .border(.blue)
                     .padding()
                 
                 Button("Roll") {
