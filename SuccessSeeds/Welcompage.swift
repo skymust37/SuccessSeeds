@@ -10,31 +10,15 @@ import SwiftUI
 struct Welcomepage: View {
     var body: some View {
         VStack {
-            ZStack {
-                RoundedRectangle(cornerRadius: 30)
-                    .frame(width: 150, height: 150)
-                    .foregroundStyle(.tint)
+                Image("welcomeImage")
+                    .resizable()
+                NavigationLink(destination: QuoteView()) {
+                    Image(systemName: "play")
+                        .font(.largeTitle)
+                        .foregroundStyle(.primary)
+                }
+                .padding(40)
                 
-                Image(systemName: "figure.hiking")
-                    .font(.system(size: 70))
-                    .foregroundStyle(.white)
-            }
-            
-            Text("Welcome to Success Seeds")
-                .font(.title)
-                .fontWeight(.semibold)
-                .padding(.top)
-            
-            Text("당신과 함께 성장하는 지혜의 한 줄.")
-                .font(.title2)
-                .multilineTextAlignment(.center)
-            
-            NavigationLink(destination: QuoteView()) {
-                Text("시작하기")
-            }
-            .buttonStyle(.glassProminent)
-            .padding()
-            .font(.title3)
         }
         .padding()
     }

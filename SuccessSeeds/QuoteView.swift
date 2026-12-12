@@ -16,7 +16,6 @@ struct QuoteView: View {
                     .font(.title)
                     .frame(height: 500)
                     .multilineTextAlignment(.leading)
-                    .border(.blue)
                     .padding()
                 
                 Button("Roll") {

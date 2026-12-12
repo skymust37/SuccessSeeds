@@ -6,11 +6,6 @@
 //
 import SwiftUI
 
-let gradientColors: [Color] = [
-    .gradientTop,
-    .gradientBottom
-]
-
 struct ContentView: View {
     var body: some View {
         NavigationStack {
@@ -19,8 +14,8 @@ struct ContentView: View {
                 
                 FeaturesPage()
             }
-            .background(Gradient(colors: gradientColors))
-            
+            .background(Color.black)
+
             .tabViewStyle(.page)
         }
         

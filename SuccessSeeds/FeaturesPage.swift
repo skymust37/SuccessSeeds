@@ -12,6 +12,7 @@ struct FeaturesPage: View {
         
         VStack(spacing: 30) {
             Text("Features")
+                .foregroundStyle(Color(.white))
                 .font(.title)
                 .fontWeight(.semibold)
                 .padding(.bottom)
@@ -29,6 +30,5 @@ struct FeaturesPage: View {
 #Preview {
     FeaturesPage()
         .frame(maxHeight: .infinity)
-        .background(Gradient(colors: gradientColors))
-//        .foregroundStyle(.white)
+        .background(Color.black)
 }
