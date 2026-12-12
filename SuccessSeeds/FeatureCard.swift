@@ -23,12 +23,6 @@ struct FeatureCard: View {
             Spacer()
         }
         .padding()
-        .background {
-                    RoundedRectangle(cornerRadius: 12)
-                        .foregroundStyle(.tint)
-                        .opacity(0.7)
-                        .brightness(-0.1)
-                }
         .foregroundStyle(.white)
     }
 }
