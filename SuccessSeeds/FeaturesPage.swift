@@ -19,7 +19,7 @@ struct FeaturesPage: View {
                 .padding(.top, 100)
             
             FeatureCard(iconName: "quote.bubble.fill",
-                                    description: "매일 배달되는 당신의 하루를 바꾸는 한 줄")
+                                    description: "어제의 자신을 뛰어넘는 한 문장")
             
             Spacer()
         }
