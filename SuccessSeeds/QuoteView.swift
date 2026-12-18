@@ -13,10 +13,8 @@ struct QuoteView: View {
         var body: some View {
             VStack(spacing: 20) {
                 Text(viewModel.selectedQuote.message)
-                    .font(.title)
-//                    .frame(height: 500)
-                    .frame(maxHeight: .infinity)
-                    .frame(maxWidth: .infinity)
+                    .font(.system(size: 24, weight: .regular))
+                    .frame(maxWidth: .infinity, maxHeight: .infinity)
                     .multilineTextAlignment(.leading)
                     .padding()
                 
