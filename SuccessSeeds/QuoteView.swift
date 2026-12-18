@@ -14,15 +14,18 @@ struct QuoteView: View {
             VStack(spacing: 20) {
                 Text(viewModel.selectedQuote.message)
                     .font(.title)
-                    .frame(height: 500)
+//                    .frame(height: 500)
+                    .frame(maxHeight: .infinity)
+                    .frame(maxWidth: .infinity)
                     .multilineTextAlignment(.leading)
                     .padding()
                 
-                Button("Roll") {
+                Button("다음") {
                     viewModel.rollQuote()
                 }
-                .buttonStyle(.borderedProminent)
             }
+            .background(Color.black)
+            .foregroundStyle(.white)
         }
 }
 
